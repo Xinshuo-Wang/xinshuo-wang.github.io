@@ -42,13 +42,11 @@ Currently, I am a first-year PhD student in Computer Science at the University o
 
 - Huiyi Chen, Weitai Kang, Shicheng Fan, **Xinshuo Wang**, Zhixiang Shen, Yan Yan, Philip S. Yu, Baoxin Li. [PhyRubric: Rubric-Grounded Diagnostic Evaluation of Physical Commonsense in Text-to-Video Generation](https://arxiv.org/abs/2611.13576). **Preprint** · **Video Generation Evaluation** · [📄 Paper](https://arxiv.org/abs/2611.13576) / [📦 Code](https://github.com/chenyil6/phyRubric) / [🤗 Benchmark](https://huggingface.co/datasets/kittyhy/PhyRubric-Bench) / [🤗 Train Data](https://huggingface.co/datasets/kittyhy/PhyRubric-Train) / [🤗 Judge Model](https://huggingface.co/kittyhy/PhyRubric-Judge)
 
-# 🎖 Honors and Awards
-- *2026* Outstanding Graduate Student.
-- *2025* National Scholarship, First-Class School Scholarship.
-- *2023* Scholarship for Freshmen, Outstanding Graduate, Third-Class School Scholarship.
-- *2022* First-Class School Scholarship, Merit Student.
-- *2021* First-Class School Scholarship, Merit Student, Encouragement Scholarship.
-- *2020* Encouragement Scholarship, Third Prize of National Mathematics Competition, Excellent League Membe.
+# 🎖 Selected Honors and Awards
+- **National Scholarship** (2025)
+- Outstanding Graduate Student (2026); Outstanding Graduate (2023)
+- First-Class School Scholarship (2021, 2022, 2025)
+- Third Prize, National Mathematics Competition (2020)
 
 # 📖 Educations
 - *2026.08 - present*, computer science, University of Illinois Chicago.
