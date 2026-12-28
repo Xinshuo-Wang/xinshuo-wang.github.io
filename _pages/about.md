@@ -27,41 +27,19 @@ Currently, I am a first-year PhD student in Computer Science at the University o
 - *2025.07*: &nbsp;🎉🎉 Our work "Multi-level Contextual Prototype Modulation for Compositional Zero-shot Learning" has been accepted.
 - *2025.01*: &nbsp;🎉🎉 Our work "Concept-Aware Graph Convolutional Network for Compositional Zero-Shot Learning" has been accepted.
 
-# 📝 Publications 
+# 📝 Publications and Preprints
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">TIP 2026</div><img src='images/SN-CSDN.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
+(† denotes my corresponding authorship.)
 
-[Semi-Negative Contrastive Subclass Discriminative Network for Compositional Zero-Shot Learning](https://ieeexplore.ieee.org/document/11433508)
+## First-author and Corresponding-author Publications
 
-Yang Liu, **Xinshuo Wang**, Xinbo Gao, Jungong Han, Ling Shao
+- Yang Liu, **Xinshuo Wang**†, Xinbo Gao, Jungong Han, Ling Shao. [Semi-Negative Contrastive Subclass Discriminative Network for Compositional Zero-Shot Learning](https://ieeexplore.ieee.org/document/11433508). **TIP 2026** · **Compositional Zero-Shot Learning** · [📄 Paper](https://ieeexplore.ieee.org/document/11433508) / [📦 Code](https://github.com/stupidldlk/sn-csdn) [![GitHub Stars](https://img.shields.io/github/stars/stupidldlk/sn-csdn?style=social&label=Stars)](https://github.com/stupidldlk/sn-csdn)
+- Yang Liu, **Xinshuo Wang**†, Xinbo Gao, Jungong Han, Ling Shao. [Multi-level Contextual Prototype Modulation for Compositional Zero-shot Learning](https://ieeexplore.ieee.org/document/11104968). **TIP 2025** · **Compositional Zero-Shot Learning** · [📄 Paper](https://ieeexplore.ieee.org/document/11104968)
+- Yang Liu, **Xinshuo Wang**†, Xinbo Gao, Jungong Han, Ling Shao. [Concept-Aware Graph Convolutional Network for Compositional Zero-Shot Learning](https://ieeexplore.ieee.org/document/10856526). **TNNLS 2025** · **Compositional Zero-Shot Learning** · [📄 Paper](https://ieeexplore.ieee.org/document/10856526)
 
-- We propose a Semi-Negative Contrastive Subclass Discriminative Network (SN-CSDN) based on contrastive learning. 
-</div>
-</div>
+## Collaborative Publications
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">TIP 2025</div><img src='images/MCPM.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[Multi-level Contextual Prototype Modulation for Compositional Zero-shot Learning](https://ieeexplore.ieee.org/document/11104968)
-
-Yang Liu, **Xinshuo Wang**, Xinbo Gao, Jungong Han, Ling Shao
-
-- We propose Multilevel Contextual Prototype Modulation (MCPM), a transformerbased framework with a hierarchical structure that effectively integrates attributes and objects to generate richer visual embeddings. 
-</div>
-</div>
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">TNNLS 2025</div><img src='images/CA-GCN.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[Concept-Aware Graph Convolutional Network for Compositional Zero-Shot Learning](https://ieeexplore.ieee.org/document/10856526)
-
-Yang Liu, **Xinshuo Wang**, Xinbo Gao, Jungong Han, Ling Shao
-
-- We proposed a concept-aware graph convolutional network (GCN) that utilizes cross-attentions to extract features unique to attributes and objects from paired concept-sharing inputs. 
-</div>
-</div>
-
+- Huiyi Chen, Weitai Kang, Shicheng Fan, **Xinshuo Wang**, Zhixiang Shen, Yan Yan, Philip S. Yu, Baoxin Li. [PhyRubric: Rubric-Grounded Diagnostic Evaluation of Physical Commonsense in Text-to-Video Generation](https://arxiv.org/abs/2611.13576). **Preprint** · **Video Generation Evaluation** · [📄 Paper](https://arxiv.org/abs/2611.13576) / [📦 Code](https://github.com/chenyil6/phyRubric) [![GitHub Stars](https://img.shields.io/github/stars/chenyil6/phyRubric?style=social&label=Stars)](https://github.com/chenyil6/phyRubric) / [🤗 Benchmark](https://huggingface.co/datasets/kittyhy/PhyRubric-Bench) / [🤗 Train Data](https://huggingface.co/datasets/kittyhy/PhyRubric-Train) / [🤗 Judge Model](https://huggingface.co/kittyhy/PhyRubric-Judge)
 
 # 🎖 Honors and Awards
 - *2026* Outstanding Graduate Student.
