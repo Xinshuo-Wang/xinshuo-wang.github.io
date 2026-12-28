@@ -22,8 +22,6 @@ During my master's studies, I focused on compositional zero-shot learning (CZSL)
 
 Currently, I am a first-year PhD student in Computer Science at the University of Illinois Chicago, advised by [Professor Philip S. Yu](https://cs.uic.edu/profiles/philip-yu). I am a member of the [Big Data and Social Computing (BDSC) Lab](https://bdsc-uic.github.io/). My research interests lie broadly in large language models (LLMs) and agentic AI, with a particular focus on agent memory. I am also broadly interested in topics such as agent reasoning, retrieval, learning, and long-term adaptation.
 
-[📄 **CV / Resume (PDF)**](/assets/Resume_Xinshuo_Wang.pdf) · Updated December 2026
-
 # 🔥 News
 - *2026.11*: &nbsp;🎉 Our work [PhyRubric: Rubric-Grounded Diagnostic Evaluation of Physical Commonsense in Text-to-Video Generation](https://arxiv.org/abs/2611.13576) is now available on arXiv.
 - *2026.03*: &nbsp;🎉🎉 Our work "Semi-Negative Contrastive Subclass Discriminative Network for Compositional Zero-Shot Learning" has been accepted.
