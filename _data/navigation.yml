@@ -7,13 +7,13 @@ main:
     url: "/#-news"
 
   - title: "Publications"
-    url: "/#-publications"
+    url: "/#-publications-and-preprints"
 
   - title: "Honors and Awards"
-    url: "/#-honors-and-awards"
+    url: "/#-selected-honors-and-awards"
 
   - title: "Educations"
     url: "/#-educations"
 
   - title: "CV"
-    url: "/images/CV_Xinshuo_Wang.pdf"
+    url: "/assets/Resume_Xinshuo_Wang.pdf"
